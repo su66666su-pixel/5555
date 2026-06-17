@@ -1,0 +1,100 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing Vector Node Linkages representing the secure peer system -->
+    <path
+        android:pathData="M 18,36 L 31,41"
+        android:strokeColor="#7A3DCE80"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 90,36 L 77,41"
+        android:strokeColor="#7A3DCE80"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 18,72 L 31,67"
+        android:strokeColor="#7A3DCE80"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 90,72 L 77,67"
+        android:strokeColor="#7A3DCE80"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+
+    <!-- Corner Node Circles -->
+    <!-- Node TL (18, 36) -->
+    <path
+        android:pathData="M 18,33.5 a 2.5,2.5 0 1,1 0,5 a 2.5,2.5 0 1,1 0,-5"
+        android:fillColor="#FAD02C" />
+    <!-- Node TR (90, 36) -->
+    <path
+        android:pathData="M 90,33.5 a 2.5,2.5 0 1,1 0,5 a 2.5,2.5 0 1,1 0,-5"
+        android:fillColor="#FAD02C" />
+    <!-- Node BL (18, 72) -->
+    <path
+        android:pathData="M 18,69.5 a 2.5,2.5 0 1,1 0,5 a 2.5,2.5 0 1,1 0,-5"
+        android:fillColor="#FAD02C" />
+    <!-- Node BR (90, 72) -->
+    <path
+        android:pathData="M 90,69.5 a 2.5,2.5 0 1,1 0,5 a 2.5,2.5 0 1,1 0,-5"
+        android:fillColor="#FAD02C" />
+
+    <!-- Outer Shield with Gold Radiant Gradient -->
+    <path android:pathData="M 54,26 L 77,35 L 77,58 C 77,71 67,82 54,85 C 41,82 31,71 31,58 L 31,35 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="31"
+                android:startY="26"
+                android:endX="77"
+                android:endY="85">
+                <item android:offset="0.0" android:color="#FAD02C" />
+                <item android:offset="0.5" android:color="#E5A93B" />
+                <item android:offset="1.0" android:color="#A3854B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Shield Border -->
+    <path
+        android:pathData="M 54,31 L 72,38 L 72,56 C 72,66 64,75 54,78 C 44,75 36,66 36,56 L 36,38 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:fillColor="#151518" />
+
+    <!-- Padlock Arch (Shackle) -->
+    <path
+        android:pathData="M 47,52 V 46 C 47,42.5 50,40.5 54,40.5 C 58,40.5 61,42.5 61,46 V 52"
+        android:strokeColor="#FAD02C"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Premium Golden Padlock Body -->
+    <path android:pathData="M 44,54 C 44,52.5 45.5,51 47,51 H 61 C 62.5,51 64,52.5 64,54 V 64 C 64,65.5 62.5,67 61,67 H 47 C 45.5,67 44,65.5 44,64 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="44"
+                android:startY="51"
+                android:endX="64"
+                android:endY="67">
+                <item android:offset="0.0" android:color="#FFF2A3" />
+                <item android:offset="0.5" android:color="#FAD02C" />
+                <item android:offset="1.0" android:color="#A3854B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Keyhole Icon inside Lock -->
+    <path
+        android:pathData="M 54,56 C 55.1,56 56,56.9 56,58 C 56,58.9 55.4,59.6 54.6,59.9 L 55.5,63.5 H 52.5 L 53.4,59.9 C 52.6,59.6 52,58.9 52,58 C 52,56.9 52.9,56 54,56 Z"
+        android:fillColor="#151518" />
+
+</vector>
